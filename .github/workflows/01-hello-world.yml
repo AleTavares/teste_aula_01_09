@@ -4,8 +4,10 @@ on:
     branches: [ "main" ]
   workflow_dispatch:
 jobs:
-  primeiro-job:
+  hands-on-teste:
     runs-on: ubuntu-latest
     steps:
       - name: Titulo da Aula
         run: echo "Fundamentos de CI"
+      - name: mostra a pasta atual
+        run: pwd

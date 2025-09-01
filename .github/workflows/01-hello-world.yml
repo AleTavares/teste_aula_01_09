@@ -1,0 +1,11 @@
+name: Exemplo Hands ON
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+jobs:
+  primeiro-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Titulo da Aula
+        run: echo "Fundamentos de CI"

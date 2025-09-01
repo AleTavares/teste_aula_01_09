@@ -11,3 +11,5 @@ jobs:
         run: echo "Fundamentos de CI"
       - name: mostra a pasta atual
         run: pwd
+      - name: lista os arquivos do projeto
+        run: ls /home/runner/work/teste_aula_01_09/teste_aula_01_09 -a
